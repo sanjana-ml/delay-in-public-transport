@@ -1,0 +1,50 @@
+================================================================================
+         TRANSPORT NETWORK DELAY ATTRIBUTION REPORT
+         Generated : 2026-03-13 14:17:44
+         Source    : transport_data_processed.csv
+         Records   : 500
+================================================================================
+
+SECTION 1 : ROUTE-WISE DELAY ATTRIBUTION
+--------------------------------------------------------------------------------
+Route ID         Total Delay (min)    Incidents Primary Attributed Cause
+--------------------------------------------------------------------------------
+R-103                       1048.8          108 On Time
+R-101                       1010.2          100 On Time
+R-105                        597.2           97 On Time
+R-102                        465.6           96 On Time
+R-104                        386.6           99 On Time
+--------------------------------------------------------------------------------
+TOTAL                       3508.5          500
+
+  Routes analysed   : 5
+  Overall delay     : 3,508.5 minutes
+  Top delay route   : R-103 (1048.8 min, primary cause: On Time)
+
+================================================================================
+SECTION 2 : STOP-WISE DELAY ATTRIBUTION
+--------------------------------------------------------------------------------
+Stop ID          Total Delay (min)    Incidents Primary Attributed Cause
+--------------------------------------------------------------------------------
+S-08                         434.4           51 On Time
+S-07                         424.6           51 On Time
+S-06                         394.0           51 On Time
+S-09                         353.4           39 On Time
+S-05                         346.6           51 On Time
+S-04                         330.6           51 On Time
+S-10                         322.3           27 Route Congestion Pattern
+S-11                         254.5           17 Route Congestion Pattern
+S-03                         235.3           51 On Time
+S-02                         159.5           51 On Time
+S-12                         152.5            9 Route Congestion Pattern
+S-01                         100.8           51 On Time
+--------------------------------------------------------------------------------
+TOTAL                       3508.5          500
+
+  Stops analysed    : 12
+  Overall delay     : 3,508.5 minutes
+  Top delay stop    : S-08 (434.4 min, primary cause: On Time)
+
+================================================================================
+  END OF REPORT
+================================================================================
